@@ -36,10 +36,11 @@ const ProjectCard = ({
     >
       <div className="relative aspect-video overflow-hidden bg-navy/5">
         <img
-          src={image}
+          src={image || "/placeholder.svg"}
           alt={title}
           className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
           onError={(e) => {
+            console.log("Image failed to load:", image);
             e.currentTarget.onerror = null;
             e.currentTarget.src = "/placeholder.svg";
           }}

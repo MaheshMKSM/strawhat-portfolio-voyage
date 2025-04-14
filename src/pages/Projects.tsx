@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import { Filter } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -18,12 +17,12 @@ const Projects = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  // Projects data
+  // Projects data with updated image URLs
   const allProjects = [
     {
       title: "Grand Line Navigator",
       description: "A responsive web application that helps pirates navigate through dangerous waters, providing real-time weather updates and route planning.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1461749280684-dccba630e2f6",
       tags: ["React", "TypeScript", "Tailwind CSS"],
       category: "web",
       demoUrl: "https://example.com",
@@ -32,7 +31,7 @@ const Projects = () => {
     {
       title: "Devil Fruit Database",
       description: "An interactive encyclopedia of all known Devil Fruits and their abilities, with search and filtering functions.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7",
       tags: ["Next.js", "MongoDB", "Framer Motion"],
       category: "fullstack",
       demoUrl: "https://example.com",
@@ -41,7 +40,7 @@ const Projects = () => {
     {
       title: "Bounty Hunter",
       description: "A gamified task management system that rewards users for completing tasks with bounties and achievements.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b",
       tags: ["Vue.js", "Firebase", "CSS3"],
       category: "web",
       demoUrl: "https://example.com",
@@ -50,7 +49,7 @@ const Projects = () => {
     {
       title: "Log Pose Compass",
       description: "A mobile app that serves as a digital compass and navigation tool, inspired by the Log Pose from One Piece.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
       tags: ["React Native", "Expo", "Google Maps API"],
       category: "mobile",
       demoUrl: "https://example.com",
@@ -59,7 +58,7 @@ const Projects = () => {
     {
       title: "Thousand Sunny Weather",
       description: "A weather forecast application with a nautical theme, providing detailed weather information for sailors.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1531297484001-80022131f5a1",
       tags: ["JavaScript", "OpenWeather API", "SCSS"],
       category: "web",
       demoUrl: "https://example.com",
@@ -68,7 +67,7 @@ const Projects = () => {
     {
       title: "Poneglyph Translator",
       description: "A language translation tool that supports multiple languages and includes a fun 'Poneglyph' mode for translating to fictional ancient text.",
-      image: "/placeholder.svg",
+      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b",
       tags: ["Python", "Flask", "Google Translate API"],
       category: "backend",
       demoUrl: "https://example.com",
