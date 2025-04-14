@@ -13,6 +13,7 @@ interface ProjectCardProps {
   demoUrl?: string;
   repoUrl?: string;
   className?: string;
+  style?: CSSProperties;
 }
 
 const ProjectCard = ({
@@ -23,6 +24,7 @@ const ProjectCard = ({
   demoUrl,
   repoUrl,
   className,
+  style,
 }: ProjectCardProps) => {
   return (
     <div 
@@ -30,9 +32,7 @@ const ProjectCard = ({
         "group relative overflow-hidden rounded-lg bg-white border-2 border-log transition-all duration-300 hover:shadow-xl",
         className
       )}
-      style={{
-        "--stagger": "0ms"
-      } as CSSProperties}
+      style={style}
     >
       <div className="relative aspect-video overflow-hidden bg-navy/5">
         <img

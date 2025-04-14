@@ -1,4 +1,5 @@
 
+import { CSSProperties } from "react";
 import { cn } from "@/lib/utils";
 
 interface WantedPosterProps {
@@ -8,6 +9,7 @@ interface WantedPosterProps {
   bounty: string;
   image?: string;
   className?: string;
+  style?: CSSProperties;
 }
 
 const WantedPoster = ({ 
@@ -16,13 +18,14 @@ const WantedPoster = ({
   level, 
   bounty, 
   image = "/placeholder.svg",
-  className 
+  className,
+  style
 }: WantedPosterProps) => {
   // Calculate level stars (max 5)
   const stars = Array.from({ length: 5 }, (_, i) => i < level);
   
   return (
-    <div className={cn("bounty-poster animate-bob max-w-xs mx-auto", className)}>
+    <div className={cn("bounty-poster animate-bob max-w-xs mx-auto", className)} style={style}>
       <div className="text-center mb-2">
         <h3 className="text-2xl font-onepiece text-navy border-b-2 border-log pb-1 uppercase">WANTED</h3>
         <p className="text-sm my-1">DEAD OR ALIVE</p>
