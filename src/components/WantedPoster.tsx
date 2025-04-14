@@ -32,11 +32,15 @@ const WantedPoster = ({
       </div>
       
       <div className="flex justify-center mb-3">
-        <div className="w-32 h-32 border-2 border-log overflow-hidden">
+        <div className="w-32 h-32 border-2 border-log overflow-hidden bg-gray-100">
           <img 
             src={image} 
             alt={name} 
             className="w-full h-full object-cover"
+            onError={(e) => {
+              e.currentTarget.onerror = null;
+              e.currentTarget.src = "/placeholder.svg";
+            }}
           />
         </div>
       </div>
