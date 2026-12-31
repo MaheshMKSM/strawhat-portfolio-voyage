@@ -71,3 +71,7 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+## Licence
+
+[MIT](LICENSE) for the code. The theme is inspired by One Piece, whose names and characters belong to their owners and are not covered. The sample photos load from Unsplash and are not covered either.
